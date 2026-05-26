@@ -666,6 +666,12 @@ xclip
 .right-box-pro img{
 	position: relative;
 	z-index: 2;
+    width: 100%;
+    height: auto;
+    display: block;
+    aspect-ratio: 4 / 5;
+    border-radius: 100px 100px 0px 100px;
+    object-fit: cover;
 }
 .right-box-pro::before {
     content: "";
